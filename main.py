@@ -20,7 +20,7 @@ app = FastAPI(
 
 
 # =====================================
-# FRONTEND ULANISHI (CORS)
+# FRONTEND CORS
 # =====================================
 
 app.add_middleware(
@@ -29,6 +29,7 @@ app.add_middleware(
         "http://localhost:5173",
         "http://127.0.0.1:5173",
         "https://coruscating-cannoli-7465d2.netlify.app",
+        "https://leafy-blancmange-a9403c.netlify.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
@@ -74,4 +75,3 @@ def health():
         "status": "ok",
         "message": "Server ishlayapti"
     }
-    
