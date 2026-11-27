@@ -28,6 +28,7 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:5173",
         "http://127.0.0.1:5173",
+        "https://coruscating-cannoli-7465d2.netlify.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
@@ -73,3 +74,4 @@ def health():
         "status": "ok",
         "message": "Server ishlayapti"
     }
+    
